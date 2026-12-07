@@ -16,3 +16,7 @@ Run `make -B` from this directory to rebuild the ten-page PDF with GNU Make and 
 Run `make check` for the six exact modular computations in the paper. They require Python 3.9 or later with NumPy, SciPy, and SymPy. These programs compute the multiplier at 11, test the long recurrence in moving-point and polynomial coordinates, check the four branch-point residues, and test the cohomological criterion in genus four and the three-direction example in genus seven.
 
 The [independent audit program](checks/independent_audit.py) uses a second implementation. Run `python3 -B checks/independent_audit.py --long` to include both order-1341 tests. Their normalized residues are $9$ and $2$ modulo $11$. The [review record](review/scope.txt) identifies the edition and scope of the audits. The [source notes](sources/references.txt) identify the results used in the proofs.
+
+## License
+
+Project-owned material in this repository, including the corresponding files in earlier public versions and downloads, is available under the [Apache License, Version 2.0](LICENSE). Third-party material retains its own terms. Existing license grants continue to apply.
