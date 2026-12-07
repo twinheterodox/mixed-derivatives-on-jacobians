@@ -1,5 +1,7 @@
 # Mixed derivative congruences on cyclotomic Jacobians
 
+The maintained edition is in [number-fields-and-arithmetic-geometry/mixed-derivatives-on-jacobians](https://github.com/twinheterodox/number-fields-and-arithmetic-geometry/tree/main/mixed-derivatives-on-jacobians). [Read the paper](https://github.com/twinheterodox/number-fields-and-arithmetic-geometry/blob/main/mixed-derivatives-on-jacobians/output/pdf/mixed-derivatives-on-jacobians.pdf) or open the collection for its source and verification files.
+
 twinheterodox<br>
 Prepared with Codex
 
